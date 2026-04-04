@@ -7,7 +7,6 @@ function searchBible() {
         return;
     }
 
-    // Bible passages database
     const demoPassages = {
         "john 3:16": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
         "psalm 23:1": "The Lord is my shepherd; I shall not want.",
