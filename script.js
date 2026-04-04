@@ -7,7 +7,7 @@ function searchBible() {
         return;
     }
 
-    // Simple demo passages — you can replace with real API later
+    // Bible passages database
     const demoPassages = {
         "john 3:16": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
         "psalm 23:1": "The Lord is my shepherd; I shall not want.",
@@ -16,9 +16,10 @@ function searchBible() {
     };
 
     const key = ref.toLowerCase();
+    
     if (demoPassages[key]) {
         resultDiv.innerHTML = `<strong>${ref}</strong><br>“${demoPassages[key]}”`;
     } else {
-        resultDiv.innerHTML = `🙏 ${ref} — Open your Bible or check spelling. (Try: John 3:16, Psalm 23:1)`;
+        resultDiv.innerHTML = `${ref} — Open your Bible or check spelling. (Try: John 3:16, Psalm 23:1, Romans 8:28)`;
     }
 }
