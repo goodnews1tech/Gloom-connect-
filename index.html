@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Study Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📖 Bible Study Guide</h1>
+        <p>Questions, answers & passages to grow your faith</p>
+    </header>
+
+    <main>
+        <section class="featured-passage">
+            <h2>📜 Verse of the Day</h2>
+            <p id="verseOfDay">John 3:16 - "For God so loved the world..."</p>
+        </section>
+
+        <section class="qa-section">
+            <h2>❓ Bible Q&A</h2>
+            <div class="qa-item">
+                <p class="question">Q: Who wrote the book of Genesis?</p>
+                <p class="answer">A: Moses (traditionally).</p>
+            </div>
+            <div class="qa-item">
+                <p class="question">Q: What is the shortest verse in the Bible?</p>
+                <p class="answer">A: John 11:35 – "Jesus wept."</p>
+            </div>
+            <div class="qa-item">
+                <p class="question">Q: How many books are in the New Testament?</p>
+                <p class="answer">A: 27 books.</p>
+            </div>
+        </section>
+
+        <section class="passages">
+            <h2>📖 Popular Bible Passages</h2>
+            <ul>
+                <li><strong>Psalm 23</strong> – The Lord is my shepherd</li>
+                <li><strong>Romans 8:28</strong> – All things work for good</li>
+                <li><strong>Philippians 4:13</strong> – I can do all things through Christ</li>
+            </ul>
+        </section>
+
+        <section class="study-tools">
+            <h2>🔍 Search a Passage</h2>
+            <input type="text" id="bibleRef" placeholder="e.g., John 3:16">
+            <button onclick="searchBible()">Read</button>
+            <p id="searchResult"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Bible Study Guide | Grace & Truth</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
